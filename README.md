@@ -59,10 +59,10 @@
 
 ## 📂 DATABASE CLASSIFIED (PROJETOS)
 
+- 🐚 **[mini-shell](https://github.com/Fepe132/mini-shell):** interpretador de comandos Unix em C com pipes, redirecionamento de E/S e builtins.
+- 🧭 **[pathfinder](https://github.com/Fepe132/pathfinder):** gerador de labirintos que compara BFS, Dijkstra e A* em C++17.
+- 📚 **[biblioteca-sql](https://github.com/Fepe132/biblioteca-sql):** banco de dados de biblioteca com triggers, views, CTEs e funções de janela.
 - 🤖 **Agência de IA & Automação:** soluções com Inteligência Artificial para otimização e automação de processos.
-- ⚙️ **Algoritmos em C/C++:** modelagem e desenvolvimento de algoritmos estruturados para resolver problemas computacionais.
-- 🗄️ **Bancos de Dados Relacionais:** criação, modelagem e consultas com SQL.
-- 🛠️ **Próximos projetos:** em breve...
 
 ---
 
