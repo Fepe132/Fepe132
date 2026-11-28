@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 200" width="820" height="200">
+<defs><filter id="cglow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="4"/></filter></defs>
+<rect width="820" height="200" fill="#050505"/>
+<path d="M0 184h1.1v1.1h-1.1zM237 42h1.1v1.1h-1.1zM598 106h1.1v1.1h-1.1zM270 150h1.1v1.1h-1.1zM619 108h1.1v1.1h-1.1zM561 127h1.1v1.1h-1.1zM669 48h1.1v1.1h-1.1zM306 141h1.1v1.1h-1.1zM572 10h1.1v1.1h-1.1zM560 93h1.1v1.1h-1.1zM756 161h1.1v1.1h-1.1zM100 102h1.1v1.1h-1.1zM756 137h1.1v1.1h-1.1zM527 115h1.1v1.1h-1.1zM747 181h1.1v1.1h-1.1zM305 67h1.1v1.1h-1.1zM686 66h1.1v1.1h-1.1zM125 59h1.1v1.1h-1.1zM351 58h1.1v1.1h-1.1zM768 111h1.1v1.1h-1.1zM598 175h1.1v1.1h-1.1zM48 54h1.1v1.1h-1.1zM459 101h1.1v1.1h-1.1zM345 38h1.1v1.1h-1.1zM745 10h1.1v1.1h-1.1zM299 68h1.1v1.1h-1.1zM544 184h1.1v1.1h-1.1zM422 33h1.1v1.1h-1.1zM332 56h1.1v1.1h-1.1zM298 84h1.1v1.1h-1.1zM272 106h1.1v1.1h-1.1zM503 46h1.1v1.1h-1.1zM743 91h1.1v1.1h-1.1zM707 127h1.1v1.1h-1.1zM520 103h1.1v1.1h-1.1zM414 137h1.1v1.1h-1.1zM770 79h1.1v1.1h-1.1zM580 50h1.1v1.1h-1.1zM481 70h1.1v1.1h-1.1zM271 78h1.1v1.1h-1.1zM651 175h1.1v1.1h-1.1zM91 163h1.1v1.1h-1.1zM63 81h1.1v1.1h-1.1zM125 15h1.1v1.1h-1.1zM816 44h1.1v1.1h-1.1zM518 28h1.1v1.1h-1.1zM374 118h1.1v1.1h-1.1zM112 184h1.1v1.1h-1.1zM725 178h1.1v1.1h-1.1zM725 181h1.1v1.1h-1.1z" fill="#5a5a5a" opacity="0.6"/>
+<polyline points="80,140 190,70 310,120 420,50 540,110 650,60 750,130" fill="none" stroke="#3a3a3a" stroke-width="1"/>
+<line x1="310" y1="120" x2="360" y2="175" stroke="#3a3a3a" stroke-width="1"/>
+<line x1="540" y1="110" x2="500" y2="175" stroke="#3a3a3a" stroke-width="1"/>
+<g fill="#ffffff">
+<circle cx="80" cy="140" r="8" opacity="0.5" filter="url(#cglow)"/><circle cx="80" cy="140" r="3"/>
+<circle cx="190" cy="70" r="8" opacity="0.5" filter="url(#cglow)"/><circle cx="190" cy="70" r="3"/>
+<circle cx="310" cy="120" r="8" opacity="0.5" filter="url(#cglow)"/><circle cx="310" cy="120" r="3"/>
+<circle cx="420" cy="50" r="8" opacity="0.5" filter="url(#cglow)"/><circle cx="420" cy="50" r="3"/>
+<circle cx="540" cy="110" r="8" opacity="0.5" filter="url(#cglow)"/><circle cx="540" cy="110" r="3"/>
+<circle cx="650" cy="60" r="8" opacity="0.5" filter="url(#cglow)"/><circle cx="650" cy="60" r="3"/>
+<circle cx="750" cy="130" r="8" opacity="0.5" filter="url(#cglow)"/><circle cx="750" cy="130" r="3"/>
+<circle cx="360" cy="175" r="2.2" opacity="0.7"/><circle cx="500" cy="175" r="2.2" opacity="0.7"/>
+</g>
+<text x="80" y="168" font-family="'JetBrains Mono',SFMono-Regular,Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#e6e6e6" letter-spacing="1">C</text>
+<text x="190" y="50" font-family="'JetBrains Mono',SFMono-Regular,Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#e6e6e6" letter-spacing="1">C++</text>
+<text x="290" y="104" font-family="'JetBrains Mono',SFMono-Regular,Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#e6e6e6" letter-spacing="1">SQL</text>
+<text x="420" y="30" font-family="'JetBrains Mono',SFMono-Regular,Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#e6e6e6" letter-spacing="1">IA</text>
+<text x="562" y="98" font-family="'JetBrains Mono',SFMono-Regular,Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#e6e6e6" letter-spacing="1">Git</text>
+<text x="650" y="40" font-family="'JetBrains Mono',SFMono-Regular,Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#e6e6e6" letter-spacing="1">Linux</text>
+<text x="750" y="158" font-family="'JetBrains Mono',SFMono-Regular,Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#e6e6e6" letter-spacing="1">POO</text>
+<text x="360" y="196" font-family="'JetBrains Mono',SFMono-Regular,Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="11" text-anchor="middle" fill="#8a8a8a" letter-spacing="1">estruturas de dados</text>
+<text x="520" y="160" font-family="'JetBrains Mono',SFMono-Regular,Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="11" text-anchor="middle" fill="#8a8a8a" letter-spacing="1">algoritmos</text>
+<rect x="0.5" y="0.5" width="819" height="199" fill="none" stroke="#1f1f1f"/>
+</svg>
