@@ -46,7 +46,7 @@ Rotina de bordo: entender o problema → escrever código → quebrar → conser
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Fepe132&bg_color=0A0A0A&color=8A8A8A&line=D9D9D9&point=FFFFFF&area=true&area_color=2A2A2A&hide_border=false&border_color=2A2A2A&title_color=D9D9D9&custom_title=Atividade%20de%20bordo" width="100%" alt="Gráfico de atividade" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Fepe132&show_icons=true&include_all_commits=true&bg_color=0A0A0A&title_color=D9D9D9&text_color=A8A8A8&icon_color=D9D9D9&ring_color=D9D9D9&border_color=2A2A2A&locale=pt-br&custom_title=Telemetria%20de%20bordo" height="165" alt="Estatísticas do GitHub" />
 </p>
 
 <img src="./assets/h-filosofia.svg" width="100%" alt="Filosofia" />
