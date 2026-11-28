@@ -1,82 +1,54 @@
-# ⚡ LUÍS FELIPE | DEVELOPER
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=40&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=FEPE132;Lu%C3%ADs+Felipe;Hello+World!+%F0%9F%91%8B" alt="Typing SVG" />
+  <img src="./assets/banner.svg" width="100%" alt="Luís Felipe · Missão Fepe-132" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=800&color=22C55E&center=true&vCenter=true&width=600&lines=Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o;Desenvolvedor+em+Forma%C3%A7%C3%A3o;C+%7C+C%2B%2B+%7C+SQL+%7C+IA+%26+Automa%C3%A7%C3%A3o" alt="Subtitle" />
+  <img src="./assets/intro.svg" width="100%" alt="Olá, eu sou o Felipe · Estudante de Ciência da Computação · buscando estágio / júnior" />
 </p>
 
----
+<img src="./assets/h-diario.svg" width="100%" alt="Diário de bordo" />
 
-## 🛡️ MISSÃO: SOBRE MIM
+Estudante do 6º período de Ciência da Computação na FACAPE, em Petrolina — PE. Gosto de explorar o que fica abaixo da superfície: processos do sistema operacional, algoritmos de grafos e bancos de dados. Escrevo em C e C++, modelo dados em SQL e uso Inteligência Artificial para automatizar o que é repetitivo.
 
-<p>
-  <img src="https://img.shields.io/badge/STATUS-ATIVO-22c55e?style=for-the-badge&logo=github&logoColor=white&labelColor=555" />
-  <img src="https://img.shields.io/badge/LEVEL-6%C2%BA_PER%C3%8DODO-a855f7?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=555" />
-  <img src="https://img.shields.io/badge/BUSCANDO-EST%C3%81GIO_%2F_J%C3%9ANIOR-0ea5e9?style=for-the-badge&logo=rocket&logoColor=white&labelColor=555" />
-</p>
+Rotina de bordo: entender o problema → escrever código → quebrar → consertar → testar de novo.
 
-- 🎓 Cursando o **6º período de Ciência da Computação** na **FACAPE**
-- 📍 **Petrolina - PE**
-- 🤖 Desenvolvendo **soluções com Inteligência Artificial e automação**
-- 🧠 Base sólida em **Estruturas de Dados, Algoritmos e POO**
-- 🎯 Em busca de oportunidades de **estágio ou posição júnior** em TI
-
----
-
-## 🧬 NEURAL INTERFACE (TECH STACK)
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,mysql,git,github,vscode,linux&perline=8" />
-  </a>
-</p>
-
-<p align="left">
-  <img src="https://img.shields.io/badge/SQL-Modelagem_%26_Consultas-4479A1?style=for-the-badge&logo=databricks&logoColor=white" />
-  <img src="https://img.shields.io/badge/IA-Engenharia_de_Prompt-A855F7?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Automa%C3%A7%C3%A3o-Processos-22C55E?style=for-the-badge&logo=zapier&logoColor=white" />
-</p>
-
----
-
-## 📡 SYSTEM ANALYSIS
-
-*(Atividade em tempo real)*
+<img src="./assets/h-conectar.svg" width="100%" alt="Conectar" />
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Fepe132&theme=tokyonight&hide_border=true&background=0D1117&ring=A855F7&fire=A855F7&currStreakLabel=A855F7" alt="GitHub Streak" />
+  <a href="https://www.linkedin.com/in/felipe-guimar%C3%A3es-449a1723b"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" /></a>
+  <a href="mailto:luisfelipesilva396@gmail.com"><img src="./assets/btn-gmail.svg" alt="Gmail" /></a>
+  <a href="https://github.com/Fepe132"><img src="./assets/btn-github.svg" alt="GitHub" /></a>
+</p>
+
+<img src="./assets/h-constelacao.svg" width="100%" alt="Constelação de habilidades" />
+
+<p align="center">
+  <img src="./assets/constellation.svg" width="100%" alt="C, C++, SQL, IA, Git, Linux, POO, estruturas de dados e algoritmos" />
+</p>
+
+<img src="./assets/h-projetos.svg" width="100%" alt="Sistema solar de projetos" />
+
+<p align="center">
+  <img src="./assets/solar.svg" width="100%" alt="Sistema solar: mini-shell, pathfinder e biblioteca-sql orbitando" />
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Fepe132&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=22C55E&locale=pt-br" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fepe132&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&locale=pt-br" />
+  <a href="https://github.com/Fepe132/mini-shell"><img src="./assets/card-mini-shell.svg" width="32%" alt="mini-shell" /></a>
+  <a href="https://github.com/Fepe132/pathfinder"><img src="./assets/card-pathfinder.svg" width="32%" alt="pathfinder" /></a>
+  <a href="https://github.com/Fepe132/biblioteca-sql"><img src="./assets/card-biblioteca-sql.svg" width="32%" alt="biblioteca-sql" /></a>
 </p>
 
----
-
-## 📂 DATABASE CLASSIFIED (PROJETOS)
-
-- 🐚 **[mini-shell](https://github.com/Fepe132/mini-shell):** interpretador de comandos Unix em C com pipes, redirecionamento de E/S e builtins.
-- 🧭 **[pathfinder](https://github.com/Fepe132/pathfinder):** gerador de labirintos que compara BFS, Dijkstra e A* em C++17.
-- 📚 **[biblioteca-sql](https://github.com/Fepe132/biblioteca-sql):** banco de dados de biblioteca com triggers, views, CTEs e funções de janela.
-- 🤖 **Agência de IA & Automação:** soluções com Inteligência Artificial para otimização e automação de processos.
-
----
-
-## 🌐 ENCRYPTED CONNECTION
+<img src="./assets/h-telemetria.svg" width="100%" alt="Telemetria" />
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/felipe-guimar%C3%A3es-449a1723b">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:luisfelipesilva396@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <img src="https://streak-stats.demolab.com?user=Fepe132&background=0A0A0A&border=2A2A2A&ring=D9D9D9&fire=FFFFFF&currStreakNum=F2F2F2&sideNums=F2F2F2&currStreakLabel=D9D9D9&sideLabels=8A8A8A&dates=6E6E6E&stroke=262626&locale=pt_br&hide_border=false" height="165" alt="Sequência de commits" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fepe132&layout=compact&bg_color=0A0A0A&title_color=D9D9D9&text_color=A8A8A8&border_color=2A2A2A&locale=pt-br&langs_count=6" height="165" alt="Linguagens mais usadas" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Fepe132&label=ACCESS+GRANTED&color=a855f7&style=for-the-badge" alt="Visitas ao perfil" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Fepe132&bg_color=0A0A0A&color=8A8A8A&line=D9D9D9&point=FFFFFF&area=true&area_color=2A2A2A&hide_border=false&border_color=2A2A2A&title_color=D9D9D9&custom_title=Atividade%20de%20bordo" width="100%" alt="Gráfico de atividade" />
 </p>
+
+<img src="./assets/h-filosofia.svg" width="100%" alt="Filosofia" />
+
+<p align="center"><i>"Todo bug é só um planeta que ainda não foi explorado."</i><br/><sub>— Felipe</sub></p>
