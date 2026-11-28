@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Luís Felipe · Missão Fepe-132" />
+  <img src="./assets/blackhole.jpg" width="100%" alt="Luís Felipe · Missão Fepe-132 · buraco negro com lente gravitacional" />
 </p>
 
 <p align="center">
