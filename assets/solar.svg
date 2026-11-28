@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 260" width="820" height="260">
+<defs>
+<radialGradient id="sunG" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#d9d9d9"/><stop offset="1" stop-color="#7a7a7a"/></radialGradient>
+<radialGradient id="p1" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#d4d4dc"/><stop offset="0.6" stop-color="#5c5c68"/><stop offset="1" stop-color="#121216"/></radialGradient>
+<radialGradient id="p2" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#cfd8dc"/><stop offset="0.6" stop-color="#4f5b60"/><stop offset="1" stop-color="#0e1214"/></radialGradient>
+<radialGradient id="p3" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#dcd2d2"/><stop offset="0.6" stop-color="#655858"/><stop offset="1" stop-color="#151111"/></radialGradient>
+<filter id="sglow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="14"/></filter>
+</defs>
+<rect width="820" height="260" fill="#050505"/>
+<path d="M0 116h1.2v1.2h-1.2zM255 11h1.2v1.2h-1.2zM705 106h1.2v1.2h-1.2zM424 121h1.2v1.2h-1.2zM387 73h1.2v1.2h-1.2zM179 185h1.2v1.2h-1.2zM115 98h1.2v1.2h-1.2zM482 214h1.2v1.2h-1.2zM313 22h1.2v1.2h-1.2zM178 191h1.2v1.2h-1.2zM485 144h1.2v1.2h-1.2zM392 61h1.2v1.2h-1.2zM252 207h1.2v1.2h-1.2zM9 50h1.2v1.2h-1.2zM472 185h1.2v1.2h-1.2zM11 99h1.2v1.2h-1.2zM727 135h1.2v1.2h-1.2zM79 158h1.2v1.2h-1.2zM786 83h1.2v1.2h-1.2zM739 4h1.2v1.2h-1.2zM588 210h1.2v1.2h-1.2zM778 74h1.2v1.2h-1.2zM136 207h1.2v1.2h-1.2zM777 190h1.2v1.2h-1.2zM819 208h1.2v1.2h-1.2zM353 66h1.2v1.2h-1.2zM504 6h1.2v1.2h-1.2zM780 216h1.2v1.2h-1.2zM288 227h1.2v1.2h-1.2zM1 173h1.2v1.2h-1.2zM779 142h1.2v1.2h-1.2zM556 132h1.2v1.2h-1.2zM699 112h1.2v1.2h-1.2zM760 259h1.2v1.2h-1.2zM348 210h1.2v1.2h-1.2zM416 58h1.2v1.2h-1.2zM39 13h1.2v1.2h-1.2zM678 28h1.2v1.2h-1.2zM287 143h1.2v1.2h-1.2zM308 122h1.2v1.2h-1.2zM86 98h1.2v1.2h-1.2zM143 148h1.2v1.2h-1.2zM451 240h1.2v1.2h-1.2zM80 254h1.2v1.2h-1.2zM815 201h1.2v1.2h-1.2zM463 96h1.2v1.2h-1.2zM706 167h1.2v1.2h-1.2zM411 79h1.2v1.2h-1.2zM436 66h1.2v1.2h-1.2zM789 148h1.2v1.2h-1.2zM746 38h1.2v1.2h-1.2zM130 250h1.2v1.2h-1.2zM566 74h1.2v1.2h-1.2zM677 94h1.2v1.2h-1.2zM720 125h1.2v1.2h-1.2zM417 60h1.2v1.2h-1.2zM82 207h1.2v1.2h-1.2zM716 68h1.2v1.2h-1.2zM621 88h1.2v1.2h-1.2zM706 113h1.2v1.2h-1.2zM0 5h1.2v1.2h-1.2zM27 144h1.2v1.2h-1.2zM242 210h1.2v1.2h-1.2zM259 166h1.2v1.2h-1.2zM811 128h1.2v1.2h-1.2zM620 44h1.2v1.2h-1.2zM536 128h1.2v1.2h-1.2zM200 68h1.2v1.2h-1.2zM407 161h1.2v1.2h-1.2zM376 78h1.2v1.2h-1.2z" fill="#6a6a6a" opacity="0.6"/>
+<ellipse cx="410" cy="130" rx="130" ry="46" fill="none" stroke="#2a2a2a"/>
+<ellipse cx="410" cy="130" rx="250" ry="84" fill="none" stroke="#2a2a2a"/>
+<ellipse cx="410" cy="130" rx="370" ry="118" fill="none" stroke="#2a2a2a" stroke-dasharray="2 6"/>
+<circle cx="410" cy="130" r="60" fill="#ffffff" opacity="0.25" filter="url(#sglow)"/>
+<circle cx="410" cy="130" r="30" fill="url(#sunG)"/>
+<text x="410" y="134" font-family="'JetBrains Mono',SFMono-Regular,Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="11" font-weight="700" text-anchor="middle" fill="#111111" letter-spacing="1">FEPE</text>
+<circle cx="292" cy="112" r="15" fill="url(#p1)"/>
+<text x="292" y="84" font-family="'JetBrains Mono',SFMono-Regular,Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="12" font-weight="400" text-anchor="middle" fill="#cfcfcf" letter-spacing="1">mini-shell</text>
+<circle cx="620" cy="178" r="19" fill="url(#p2)"/>
+<ellipse cx="620" cy="178" rx="32" ry="7" fill="none" stroke="#9a9a9a" stroke-width="1.5" opacity="0.8"/>
+<text x="620" y="222" font-family="'JetBrains Mono',SFMono-Regular,Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="12" font-weight="400" text-anchor="middle" fill="#cfcfcf" letter-spacing="1">pathfinder</text>
+<circle cx="86" cy="150" r="23" fill="url(#p3)"/>
+<circle cx="79" cy="143" r="4" fill="#ffffff" opacity="0.15"/>
+<text x="86" y="198" font-family="'JetBrains Mono',SFMono-Regular,Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="12" font-weight="400" text-anchor="middle" fill="#cfcfcf" letter-spacing="1">biblioteca-sql</text>
+<rect x="0.5" y="0.5" width="819" height="259" fill="none" stroke="#1f1f1f"/>
+</svg>
